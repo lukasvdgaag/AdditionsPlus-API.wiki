@@ -31,6 +31,7 @@ public void onEnable() {
     // creating the action.
     // this sends the value of the action to the sender (player or console), with parsed colors. They can use [message] or [msg].
     AdditionsAction action = additions.getAPI().createCustomAction(this, "message", ActionType.NORMAL, queued -> {
+        // everything in here will be executed when the action is being called.
         queued.getSender().sendMessage(queued.getColoredValue());
     }, false, "msg");
 
