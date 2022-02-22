@@ -6,4 +6,4 @@ This wiki gives you information on how to implement AdditionsPlus in your plugin
 For a full list of actions, please check [our website](https://www.gcnt.net/additionsplus/actions).
 
 ## Setup
-Hook into AdditionsPlus
+**[Hook into AdditionsPlus](../Hook-into-AdditionsPlus)**
