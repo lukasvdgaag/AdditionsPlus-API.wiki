@@ -1,3 +1,5 @@
+> ![APIversionImg](https://img.shields.io/nexus/gcnt/net.gcnt/additionsplus?server=https%3A%2F%2Fnexuslite.gcnt.net&label=Latest%20version)  
+
 This page is about using the AdditionsPlus API in your own plugin, to either implement the Additions actions in your own plugin, add your own actions or events, or work with other features of this plugin.
 
 Please note, that the examples on this page are only available for **AdditionsPlus 2.7.0** as the plugin, and thus the API, was fully remastered in 2.7.0.
