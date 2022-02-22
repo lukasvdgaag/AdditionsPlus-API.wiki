@@ -19,7 +19,7 @@ In AdditionsPlus, you can see actions as some sort of command or executable that
 Each action is assigned to one of these types and requires a [JavaPlugin](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/plugin/java/JavaPlugin.html), identifier, and a [java Consumer](https://docs.oracle.com/javase/8/docs/api/java/util/function/Consumer.html). Think about what type of action suits your action best, because they are all handled a little differently.  
 Currently, it is not possible to add custom condition-checking actions.
 
-## Add a new action
+# Add a new action
 *For this example, you need the AdditionsAPI class as explained [here]([wiki-hook]).*  
 
 For this example, we will be registering the custom action when your plugin is being enabled. If you wish to use this exact code, please put it in your main class.
