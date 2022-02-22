@@ -7,3 +7,5 @@ For a full list of actions, please check [our website](https://www.gcnt.net/addi
 
 ## Setup
 **[Hook into AdditionsPlus](https://github.com/lukasvdgaag/AdditionsPlus-API/wiki/Hook-into-AdditionsPlus)**
+- [Add your own action](https://github.com/lukasvdgaag/AdditionsPlus-API/wiki/Add-your-own-action)
+- [Use actions in your plugin](https://github.com/lukasvdgaag/AdditionsPlus-API/wiki/Use-actions-in-your-plugin)
