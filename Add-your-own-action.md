@@ -1,7 +1,7 @@
 [wiki-hook]: ./Hook-into-AdditionsPlus
 
 # Overview
-On this page, we will be explaining how you can create custom actions for AdditionsPlus that can eventually be used by the end-users after registration. Please make sure that you have set up the dependency correctly. You can read how [here]([wiki-hook]).
+On this page, we will be explaining how you can create custom actions for AdditionsPlus that can eventually be used by the end-users after registration. Please make sure that you have set up the dependency correctly. You can read how [here][wiki-hook].
 
 ## What is an action?
 In AdditionsPlus, you can see actions as some sort of command or executable that is being performed when certain conditions are met. We currently distinguish actions in five different groups: 
@@ -20,7 +20,7 @@ Each action is assigned to one of these types and requires a [JavaPlugin](https:
 Currently, it is not possible to add custom condition-checking actions.
 
 # Add a new action
-*For this example, you need the AdditionsAPI class as explained [here]([wiki-hook]).*  
+*For this example, you need the AdditionsAPI class as explained [here][wiki-hook].*  
 
 For this example, we will be registering the custom action when your plugin is being enabled. If you wish to use this exact code, please put it in your main class.
 Please note that this code will fail when you run it since we are using default actions in this example, which are already registered.
