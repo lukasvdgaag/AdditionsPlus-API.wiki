@@ -6,6 +6,7 @@ This wiki gives you information on how to implement AdditionsPlus in your plugin
 For a full list of actions, please check [our website](https://www.gcnt.net/additionsplus/actions).
 
 ## Setup
-**[Hook into AdditionsPlus](https://github.com/lukasvdgaag/AdditionsPlus-API/wiki/Hook-into-AdditionsPlus)**
-- [Add your own action](https://github.com/lukasvdgaag/AdditionsPlus-API/wiki/Add-your-own-action)
-- [Use actions in your plugin](https://github.com/lukasvdgaag/AdditionsPlus-API/wiki/Use-actions-in-your-plugin)
+**[[Hook into AdditionsPlus|Hook-into-AdditionsPlus]]**
+- [[Add your own action|Add-your-own-action]]
+- [[Use actions in your plugin|Use-actions-in-your-plugin]]
+- [[Add your own event|Add-your-own-event]]
