@@ -10,7 +10,7 @@ In AdditionsPlus, you can see actions as some sort of command or executable that
 - `OUTER`: Action that has an opening and closing tag with arguments in between.  
   - Example: *`[math](5 * 5) / (1 / 9)[/math]`*
 - `STANDALONE`: Action that does not necessarily require a value to work, and will work without any arguments specified.  
-  - Example: *`[close]"`*
+  - Example: *`[close]`*
 - `NORMAL`: Action that requires a value to work, and cannot have any inline arguments.  
   - Example: *`[message]&aThis is a chat message`*
 - `COMBINED`: Action that has to be combined with a NORMAL or INNER action in order to work. This is often used for condition checking, but without the need for arguments.  
