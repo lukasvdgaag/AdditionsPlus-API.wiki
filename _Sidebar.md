@@ -9,6 +9,8 @@
 - [[Use actions in your plugin|Use-actions-in-your-plugin]]
 - [[Add your own action|Add-your-own-action]]
   - [[What is an action?|Add-your-own-action#what-is-an-action]]
+- [[Add your own event|Add-your-own-event]]
+  - [[What is an event?|Add-your-own-event#what-is-an-event]]
 
 
 *Created by [GCNT](https://www.gcnt.net/).*
