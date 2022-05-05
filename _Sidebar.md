@@ -13,5 +13,7 @@
   - [[What is an event?|Add-your-own-event#what-is-an-event]]
   - [[Calling the event|Add-your-own-event#calling-the-event]]
 
+### Features
+- [[Items|Items]]
 
 *Created by [GCNT](https://www.gcnt.net/).*
