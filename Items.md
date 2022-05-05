@@ -8,6 +8,7 @@ On this page, we will be discussing how you can create all different kinds of cu
   * [HeadDatabase integration](#HeadDatabase-integration)
   * [ItemsAdder integration](#ItemsAdder-integration)
   * [Potions](#Potions)
+  * [Colored leather armor](#Colored-leather-armor)
 
 
 ## The basic item
@@ -85,4 +86,11 @@ You can customize potions by changing the base potion and additionally the color
   # the HEX color of the potion.
   # please know that using this will set the base potion to "WATER" since they can't all have colors.
   potion_color: "#118c44"
+```
+
+## Colored leather armor
+In Minecraft, leather armor supports the use of custom RGB colors. This includes `LEATHER_HELMET`, `LEATHER_CHESTPLATE`, `LEATHER_LEGGINGS`, and `LEATHER_BOOTS`. Colors should be in HEX format.
+```yaml
+  material: LEATHER_CHESTPLATE
+  armor_color: "#5ed6b0" # light blue-colored armor
 ```
