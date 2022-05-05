@@ -4,7 +4,7 @@
 
 **[[Main Page|Home]]**
 
-### Setup
+### Developer API
 - [[Hook into AdditionsPlus|Hook-into-AdditionsPlus]]
 - [[Use actions in your plugin|Use-actions-in-your-plugin]]
 - [[Add your own action|Add-your-own-action]]
@@ -13,7 +13,7 @@
   - [[What is an event?|Add-your-own-event#what-is-an-event]]
   - [[Calling the event|Add-your-own-event#calling-the-event]]
 
-### Features
+### Plugin Setup
 - [[Items|Items]]
 
 *Created by [GCNT](https://www.gcnt.net/).*
