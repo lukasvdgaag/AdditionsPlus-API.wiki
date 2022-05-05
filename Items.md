@@ -2,7 +2,7 @@
 On this page, we will be discussing how you can create all different kinds of custom items with the AdditionsPlus plugin. For all features to work correctly, please make sure that you are running the latest version of AdditionsPlus. Please know that some features may not be available on all versions of Bukkit/Minecraft.
 
 * [The basic item](#The-basic-item)
-* [Add click actions & additional options](#Add-click-actions-&-additional-options)
+* [Add click actions & additional options](#add-click-actions--additional-options)
 * [Special materials](#Special-materials)
   * [Player heads](#Player-heads)
   * [HeadDatabase integration](#HeadDatabase-integration)
