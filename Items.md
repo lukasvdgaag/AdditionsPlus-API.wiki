@@ -15,6 +15,7 @@ On this page, we will be discussing how you can create all different kinds of cu
   * [ItemsAdder integration](#ItemsAdder-integration)
   * [Potions](#Potions)
   * [Colored leather armor](#Colored-leather-armor)
+* [All config options](#all-config-options)
 
 
 ## The basic item
@@ -135,3 +136,33 @@ In Minecraft, leather armor supports the use of custom RGB colors. This includes
   material: LEATHER_CHESTPLATE
   armor_color: "#5ed6b0" # light blue-colored armor
 ```
+
+## All config options
+| Option | Default | Description |
+| :--- | :--- | :---- |
+| `material` | STONE | material of the item |
+| `amount` | 1 | amount of the item |
+| `lore` | | lore (hover description) of the item |
+| `slot` | | the inventory slot the item should be put in |
+| `cooldown` | 0 | the cooldown in ticks |
+| `cooldownMessage` | &cYou can't use this item for another %time%. | message shown when the item is on cooldown |
+| `permission` | | permission node of the item |
+| `permissionMessage` | &cYou are not allowed to use this item. | message shown when the player has no permission |
+| `left_click_actions` | | actions to be executed on left-click interactions |
+| `right_click_actions` | | actions to be executed on right-click interactions |
+| `actions` | | actions to be executed on any interaction that's not left- or right-click |
+| `itemOptions` | | list of custom additional options |
+| `displayName` | | display name of the item |
+| `data` | 0 | *(1.8 - 1.12)* material data type (such as color number for wool) |
+| `durability` | | the durability that's left of the item |
+| `itemFlags` | | list of item flags |
+| `enchantments` | | list of enchantments to be applied |
+| `unbreakable` | false | *(1.9+)* whether the item should be unbreakable |
+| `custom_model_data` | 0 | custom model data used in resource packs |
+| `armor_color` | | HEX color code of leather armor |
+| `potion_type` | | the type of potion |
+| `potion_color` | | HEX color code of the potion |
+| `potion_extended` | false | whether the potion has extended duration |
+| `potion_upgraded` | false | whether the potion is upgraded (higher level) |
+| `item_interaction_cost` | 0 | items that it will cost to use the item |
+| `item_interaction_cost_fail_message` | &cYou must have at least %cost% items to do this. You only have %found%. | message sent when the player does not have enough items |
